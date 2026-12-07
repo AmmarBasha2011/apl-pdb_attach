@@ -1,0 +1,20 @@
+{
+  "name": "pdb_attach",
+  "package": "pdb-attach",
+  "version": "1.0.0",
+  "title": "مكتبة pdb_attach — مكتبة pdb_attach للغة APL للغة APL",
+  "description": "مكتبة pdb_attach للغة APL. كلمات عربية للغة APL تلف حزمة pdb_attach.",
+  "entry": "pdb_attach_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pdb-attach"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pdb_attach"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pdb_attach"
+}
